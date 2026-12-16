@@ -1,0 +1,15 @@
+- insert:
+    - id: mcp-mcudeva
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: mcudeva
+        transport: stdio
+        command: 'C:\Windows\System32\cmd.exe'
+        args:
+          - '/d'
+          - '/c'
+          - !!js "process.getBuiltinModule('node:url').fileURLToPath(new URL('node_modules/@local/mcudeva-mcp/launch.cmd', ctx.baseUrl))"
+          - 'mcp'
+        startupTimeoutMs: 60000
+        toolCallTimeoutMs: 600000
+        failOnStartupError: true

@@ -1,0 +1,12 @@
+{
+  "name": "@local/mcudeva-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Connects the GD32 MCUDeva MCP server so the agent can scan probes, build, erase, flash and debug GD32 firmware.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/arduinochen/dsh-gd32-freetools.git", "directory": "mcudeva-mcp" },
+  "exports": { "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
+  "files": ["cordis.patch.yml", "launch.cmd", "locale/*.json", "docs", "icon.svg"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

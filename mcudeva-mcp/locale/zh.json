@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GD32 MCUDeva 工具",
+    "description": "接入 GD32 MCUDeva 的 MCP 服务，让 Agent 可以扫描探针、初始化构建、编译、擦除、烧录和调试 GD32 固件。",
+    "detail": "docs/DETAIL.md"
+  }
+}

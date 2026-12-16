@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GD32 MCUDeva tools",
+    "description": "Connects the GD32 MCUDeva MCP server so the agent can scan probes, initialize build systems, build, erase, flash and debug GD32 firmware.",
+    "detail": "docs/DETAIL.md"
+  }
+}

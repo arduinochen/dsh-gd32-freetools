@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GD32 MCUDeva 串口",
+    "description": "接入 GD32 MCUDeva 的串口 MCP 服务，让 Agent 可以列出串口，并在一次调用里发送字节、读取回复。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GD32 MCUDeva serial port",
+    "description": "Connects the GD32 MCUDeva serial MCP server so the agent can list serial ports and send bytes to a port while reading the reply in one call.",
+    "detail": "docs/DETAIL.md"
+  }
+}

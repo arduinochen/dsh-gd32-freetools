@@ -1,0 +1,12 @@
+{
+  "name": "@local/mcudeva-serial-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Connects the GD32 MCUDeva serial MCP server so the agent can list, open and transact with serial ports.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/arduinochen/dsh-gd32-freetools.git", "directory": "mcudeva-serial-mcp" },
+  "exports": { "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
+  "files": ["cordis.patch.yml", "launch.cmd", "locale/*.json", "docs", "icon.svg"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}
